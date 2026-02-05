@@ -1,0 +1,142 @@
+{
+  "quizzes": [
+    {
+      "id": "quiz_1",
+      "title": "General Knowledge",
+      "description": "Test your general knowledge with diverse questions",
+      "questions": [
+        {
+          "id": 1,
+          "question": "What is the capital of France?",
+          "options": ["London", "Berlin", "Paris", "Madrid"],
+          "correctAnswer": 2,
+          "category": "Geography",
+          "difficulty": "easy"
+        },
+        {
+          "id": 2,
+          "question": "Which planet is known as the Red Planet?",
+          "options": ["Venus", "Mars", "Jupiter", "Saturn"],
+          "correctAnswer": 1,
+          "category": "Science",
+          "difficulty": "easy"
+        },
+        {
+          "id": 3,
+          "question": "What is the largest ocean on Earth?",
+          "options": ["Atlantic Ocean", "Indian Ocean", "Arctic Ocean", "Pacific Ocean"],
+          "correctAnswer": 3,
+          "category": "Geography",
+          "difficulty": "easy"
+        },
+        {
+          "id": 4,
+          "question": "Who painted the Mona Lisa?",
+          "options": ["Michelangelo", "Leonardo da Vinci", "Raphael", "Donatello"],
+          "correctAnswer": 1,
+          "category": "Art",
+          "difficulty": "easy"
+        },
+        {
+          "id": 5,
+          "question": "What is the chemical symbol for Gold?",
+          "options": ["Go", "Gd", "Au", "Ag"],
+          "correctAnswer": 2,
+          "category": "Chemistry",
+          "difficulty": "medium"
+        },
+        {
+          "id": 6,
+          "question": "In what year did the Titanic sink?",
+          "options": ["1912", "1915", "1920", "1905"],
+          "correctAnswer": 0,
+          "category": "History",
+          "difficulty": "easy"
+        },
+        {
+          "id": 7,
+          "question": "Which country has the most populous city?",
+          "options": ["China", "India", "Japan", "Indonesia"],
+          "correctAnswer": 0,
+          "category": "Geography",
+          "difficulty": "medium"
+        },
+        {
+          "id": 8,
+          "question": "What is the smallest country in the world?",
+          "options": ["Monaco", "San Marino", "Vatican City", "Liechtenstein"],
+          "correctAnswer": 2,
+          "category": "Geography",
+          "difficulty": "medium"
+        },
+        {
+          "id": 9,
+          "question": "How many strings does a violin have?",
+          "options": ["4", "5", "6", "8"],
+          "correctAnswer": 0,
+          "category": "Music",
+          "difficulty": "easy"
+        },
+        {
+          "id": 10,
+          "question": "What is the speed of light?",
+          "options": ["300,000 km/s", "150,000 km/s", "500,000 km/s", "200,000 km/s"],
+          "correctAnswer": 0,
+          "category": "Physics",
+          "difficulty": "hard"
+        }
+      ],
+      "timePerQuestion": 30,
+      "totalQuestions": 10
+    },
+    {
+      "id": "quiz_2",
+      "title": "JavaScript Basics",
+      "description": "Test your JavaScript knowledge",
+      "questions": [
+        {
+          "id": 1,
+          "question": "What does DOM stand for?",
+          "options": ["Document Object Model", "Data Object Model", "Document Output Model", "Data Output Model"],
+          "correctAnswer": 0,
+          "category": "Programming",
+          "difficulty": "easy"
+        },
+        {
+          "id": 2,
+          "question": "Which method is used to add an element to the end of an array?",
+          "options": ["add()", "append()", "push()", "insert()"],
+          "correctAnswer": 2,
+          "category": "Programming",
+          "difficulty": "easy"
+        },
+        {
+          "id": 3,
+          "question": "What is the correct way to write a comment in JavaScript?",
+          "options": ["// This is a comment", "<!-- This is a comment -->", "# This is a comment", "** This is a comment **"],
+          "correctAnswer": 0,
+          "category": "Programming",
+          "difficulty": "easy"
+        },
+        {
+          "id": 4,
+          "question": "Which keyword is used to declare a variable that cannot be changed?",
+          "options": ["let", "const", "var", "static"],
+          "correctAnswer": 1,
+          "category": "Programming",
+          "difficulty": "easy"
+        },
+        {
+          "id": 5,
+          "question": "What is the output of typeof NaN?",
+          "options": ["'NaN'", "'number'", "'undefined'", "'object'"],
+          "correctAnswer": 1,
+          "category": "Programming",
+          "difficulty": "hard"
+        }
+      ],
+      "timePerQuestion": 25,
+      "totalQuestions": 5
+    }
+  ]
+}
